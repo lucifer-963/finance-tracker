@@ -1,0 +1,21 @@
+1.) Update the LLM model configuration to use `openrouter/free` everywhere.
+   - Search the entire codebase for any previous LLM model/provider names and replace them with `openrouter/free` (or the correct OpenRouter identifier used in this project).
+   - Update any environment variables, config files, and hard-coded values that refer to the old LLM provider/model.
+   - Update all related documentation (including `README.md`) so setup instructions and examples mention `openrouter/free` consistently.
+
+2.) Fix the issue where the AI response is cutoff or coming back as null.
+   - Add logging around the AI call to capture request/response payloads and any errors from the provider.
+   - Ensure the API client reads the full response body (or streaming chunks) before returning to the caller.
+   - Add robust error handling and user-facing error messages when the provider returns an error or empty response.
+   - Add at least one automated test (or manual test script) that verifies a full, non-truncated AI response.
+
+3.) Separate router and controller code.
+   - Create a dedicated controllers layer (e.g. `controllers/` directory) for business logic and request handling.
+   - Keep route definition files focused only on routing (HTTP method, path, middleware) and delegate to controller functions.
+   - Move existing inline route handlers into controller functions and update imports accordingly.
+   - Ensure controllers are testable independently of the web framework where possible.
+
+4.) Final verification and cleanup.
+   - Run all tests and linters; fix any failures introduced by the above changes.
+   - Manually test the main AI-related flows in the app to confirm responses are complete and non-null.
+   - Confirm documentation and example commands match the updated behavior and configuration.

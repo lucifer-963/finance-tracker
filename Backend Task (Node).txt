@@ -1,0 +1,176 @@
+﻿
+ 
+Personal Finance Tracker
+Instructions 
+
+ 
+Over the next 5 days, you’ll be building a ‘Personal Finance Tracker’ — a comprehensive tool to manage and 
+analyze a user’s financial health. Before you get started, a couple of instructions:​
+ 
+
+1.​ The take-home assignment has been broken into two parts — (a) the basic task, and (b) extra credit. For 
+evaluation purposes, it is only compulsory to attempt all sub-parts of (a) the basic task. The nature of extra 
+credit is such that you only get points for extra credit if and only if all sub-parts of (a) the basic task have 
+been completed and are fully functional.​
+ 
+
+2.​ You must exclusively use Node + Express + PostgreSQL to build and complete this assignment.​
+ 
+
+
+
+
+ 
+ 
+ 
+
+ 
+
+1 
+
+
+
+Part A — The Basic Task 
+ 
+
+ 
+Your task is to develop a web application where users can track their income, expenses, and investments. Users 
+should be able to get insights and generate reports on their financial standing. Use very basic HTML/CSS/JS for 
+the interface — it can be the bare minimum just to demo the backend functionality. We’re evaluating your 
+backend skills, not frontend :)  
+ 
+The development of this project will be phased to ensure structured progress. 
+ 
+
+ 
+
+Day 1-2: Basic Functionality 
+ 
+
+ 
+1.​ User Authentication: Implement user authentication. The users should be able to register, log in, and manage 
+
+their profiles.​
+ 
+
+2.​ Database Structure: Create a well-defined database structure and implement it using models. The database 
+should support the tracking of various financial details, including: 
+
+a.​ Income sources and the amount from each source 
+b.​ Expense categories and the amount spent in each 
+c.​ An item (or transaction) should have a date, amount, and a description 
+
+ 
+3.​ Transaction Management: Allow users to add, edit, and delete income and expense transactions. You must 
+
+be able to handle various edge cases, such as: 
+a.​ Negative amount, or refunds in expense categories 
+b.​ User deleting a category with existing transactions 
+c.​ Handle decimal precision correctly 
+
+ 
+4.​ Dashboard: Develop a dashboard that provides an overview of the user's financial status, including graphical 
+
+representations of income, expenses, and savings.​
+ 
+
+5.​ Reporting: Users should be able to generate reports on their financial data, such as monthly income vs. 
+expenses report.​
+ 
+
+6.​ Budgeting: Allow users to set budget goals for different expense categories and track their progress.​
+ 
+
+ 
+ 
+
+2 
+
+
+
+Day 3: Additional Features 
+ 
+
+ 
+1.​ OAuth Integration: Allow users to sign up using Google.​
+
+ 
+2.​ Notification System: Set up a system to notify users about budget overruns, etc., using email notifications 
+
+through Sendgrid or another service.​
+ 
+
+3.​ Receipt Uploading: Allow users to upload and store receipts for their transactions. 
+ 
+
+4.​ Multiple Currencies: Transactions must support multiple currencies, allowing users to select preferred 
+currencies while creating transactions, generating reports, etc.​
+ 
+
+ 
+
+Day 4: Deployment 
+ 
+
+ 
+Deploy your application to a production server to make it accessible online. You might consider platforms like 
+DigitalOcean, AWS, Render, or Heroku for deployment. Ensure the security and performance optimization of the 
+application during deployment. 
+ 
+ 
+
+ 
+
+Day 5: Testing 
+ 
+
+ 
+Make sure that what you’ve built works reliably! 
+
+ 
+
+3 
+
+
+
+Part B — Additional Features 
+​
+
+ 
+1.​ Integration with OpenAI:  Any LLM-based integration that you can think of. 
+
+ 
+2.​ Bank Statements Import: Allow PDF/CSV upload of bank statements with auto categorization, 
+
+duplicate detection for already imported transactions, etc. 
+ 
+
+3.​ Anomaly Detection: Identify spending anomalies and unusual transactions. 
+ 
+
+ 
+
+4 
+
+
+
+Submission 
+ 
+
+ 
+On the last day, a Google Form will be shared with you where you will have to submit the following items:​
+ 
+
+1.​ Link to the deployed, working demo. 
+2.​ Link to your private Github repository. 
+3.​ List of tasks you were able to complete / tasks you were not able to complete. 
+4.​ Record a Loom video that provides a code walkthrough and showcases all features built. Explain the logic 
+
+behind your implementation, how each component interacts, and the challenges faced. 
+ 
+ 
+Best of luck! 
+ 
+ 
+
+Create s Simple HTML,CSS,JS frontend with simple design
